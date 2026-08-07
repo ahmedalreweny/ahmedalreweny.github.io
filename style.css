@@ -222,6 +222,10 @@ body {
   transition: transform 0.25s, box-shadow 0.25s, border-color 0.25s;
 }
 
+.work-card-wide {
+  grid-column: 1 / -1;
+}
+
 .work-card:hover {
   transform: translateY(-6px);
   border-color: rgba(79, 209, 197, 0.5);
