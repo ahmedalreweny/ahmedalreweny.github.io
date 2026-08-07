@@ -6,14 +6,14 @@
 }
 
 :root {
-  --bg: #0f1720;
-  --bg-alt: #131c27;
-  --surface: #1b2735;
-  --text: #e6edf3;
-  --muted: #97a3b4;
-  --accent: #4fd1c5;
-  --accent-2: #63b3ed;
-  --border: #263241;
+  --bg: #ffffff;
+  --bg-alt: #f7f7f5;
+  --surface: #ffffff;
+  --text: #2d3436;
+  --muted: #636e72;
+  --accent: #2d6a4f;
+  --accent-2: #2d6a4f;
+  --border: #e0e0e0;
 }
 
 html {
@@ -26,14 +26,12 @@ body {
   color: var(--text);
   line-height: 1.65;
   -webkit-font-smoothing: antialiased;
+  font-size: 16px;
 }
 
 /* ============ HERO ============ */
 .hero {
-  background:
-    radial-gradient(1200px 500px at 70% -10%, rgba(79, 209, 197, 0.18), transparent 60%),
-    radial-gradient(900px 500px at 10% 10%, rgba(99, 179, 237, 0.15), transparent 55%),
-    linear-gradient(180deg, #0c131b 0%, #0f1720 100%);
+  background: var(--bg);
   border-bottom: 1px solid var(--border);
 }
 
@@ -50,10 +48,7 @@ body {
   font-weight: 800;
   letter-spacing: 0.05em;
   color: var(--accent);
-  border: 2px solid var(--accent);
-  border-radius: 8px;
-  padding: 0.2rem 0.55rem;
-  font-size: 0.95rem;
+  font-size: 1rem;
 }
 
 .nav-links {
@@ -65,7 +60,7 @@ body {
 .nav-links a {
   color: var(--muted);
   text-decoration: none;
-  font-size: 0.92rem;
+  font-size: 0.95rem;
   font-weight: 500;
   transition: color 0.2s;
 }
@@ -77,49 +72,59 @@ body {
 .hero-inner {
   max-width: 1000px;
   margin: 0 auto;
-  padding: 3.5rem 1.5rem 5rem;
-  text-align: center;
+  padding: 4rem 1.5rem 4rem;
+  display: flex;
+  align-items: center;
+  gap: 3rem;
+  flex-wrap: wrap;
 }
 
 .hero-photo {
-  width: 130px;
-  height: 130px;
+  width: 260px;
+  height: 260px;
   border-radius: 50%;
   object-fit: cover;
-  border: 3px solid rgba(79, 209, 197, 0.55);
-  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.4);
-  margin-bottom: 1.6rem;
+  border: none;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  flex-shrink: 0;
+}
+
+.hero-text {
+  flex: 1;
+  min-width: 280px;
 }
 
 .hero h1 {
-  font-size: clamp(2rem, 5vw, 3rem);
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: clamp(2.4rem, 6vw, 3.6rem);
   font-weight: 800;
-  letter-spacing: -0.02em;
+  letter-spacing: -0.01em;
+  color: var(--text);
 }
 
 .hero h1 span {
-  color: var(--accent);
-  font-weight: 600;
+  color: var(--muted);
+  font-weight: 400;
 }
 
 .hero-role {
-  font-size: clamp(1.1rem, 2.5vw, 1.4rem);
-  font-weight: 500;
-  margin-top: 0.4rem;
+  font-size: 1.15rem;
+  font-weight: 400;
+  color: var(--muted);
+  margin-top: 0.5rem;
 }
 
 .hero-tags {
   color: var(--muted);
   font-size: 0.95rem;
   letter-spacing: 0.02em;
-  margin-top: 0.6rem;
+  margin-top: 0.4rem;
 }
 
 .hero-loc {
   color: var(--muted);
-  font-size: 0.85rem;
+  font-size: 0.88rem;
   margin-top: 0.5rem;
-  opacity: 0.8;
 }
 
 .entry + .entry {
@@ -137,32 +142,32 @@ body {
 /* ============ BUTTONS ============ */
 .btn {
   display: inline-block;
-  padding: 0.6rem 1.3rem;
-  border-radius: 8px;
-  border: 1px solid var(--border);
+  padding: 0.55rem 1.2rem;
+  border-radius: 6px;
+  border: 1.5px solid var(--border);
   color: var(--text);
   text-decoration: none;
   font-size: 0.9rem;
   font-weight: 600;
   transition: all 0.2s;
-  background: rgba(255, 255, 255, 0.02);
+  background: transparent;
 }
 
 .btn:hover {
   border-color: var(--accent);
   color: var(--accent);
-  transform: translateY(-2px);
+  transform: translateY(-1px);
 }
 
 .btn-solid {
   background: var(--accent);
-  color: #08211f;
+  color: #fff;
   border-color: var(--accent);
 }
 
 .btn-solid:hover {
-  background: #6ee7db;
-  color: #08211f;
+  background: #235c43;
+  color: #fff;
 }
 
 /* ============ SECTIONS ============ */
@@ -186,12 +191,14 @@ body {
 }
 
 .section-title {
-  font-size: 1.5rem;
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 1.7rem;
   font-weight: 700;
   letter-spacing: -0.01em;
   margin-bottom: 2rem;
   position: relative;
   padding-left: 1rem;
+  color: var(--text);
 }
 
 .section-title::before {
@@ -202,7 +209,7 @@ body {
   bottom: 0.15em;
   width: 4px;
   border-radius: 2px;
-  background: linear-gradient(180deg, var(--accent), var(--accent-2));
+  background: var(--accent);
 }
 
 /* ============ WORK GRID ============ */
@@ -215,11 +222,12 @@ body {
 .work-card {
   background: var(--surface);
   border: 1px solid var(--border);
-  border-radius: 14px;
+  border-radius: 10px;
   overflow: hidden;
   display: flex;
   flex-direction: column;
   transition: transform 0.25s, box-shadow 0.25s, border-color 0.25s;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
 }
 
 .work-card-wide {
@@ -231,15 +239,15 @@ body {
 }
 
 .work-card:hover {
-  transform: translateY(-6px);
-  border-color: rgba(79, 209, 197, 0.5);
-  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.45);
+  transform: translateY(-4px);
+  border-color: var(--accent);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
 }
 
 .work-img {
   aspect-ratio: 16 / 9;
   overflow: hidden;
-  background: #0b1119;
+  background: #f0f0f0;
 }
 
 .work-img img,
@@ -267,7 +275,7 @@ body {
 .work-meta {
   color: var(--accent);
   font-size: 0.8rem;
-  font-weight: 500;
+  font-weight: 600;
   margin: 0.4rem 0 0.8rem;
   letter-spacing: 0.01em;
 }
@@ -275,6 +283,7 @@ body {
 .work-body p {
   color: var(--muted);
   font-size: 0.92rem;
+  line-height: 1.6;
 }
 
 .work-links {
@@ -298,7 +307,8 @@ body {
 .about-text {
   max-width: 760px;
   font-size: 1.05rem;
-  color: #cdd7e2;
+  color: var(--muted);
+  line-height: 1.75;
 }
 
 /* ============ SKILLS ============ */
@@ -310,7 +320,7 @@ body {
 }
 
 .skills-list li {
-  background: var(--surface);
+  background: var(--bg-alt);
   border: 1px solid var(--border);
   color: var(--text);
   padding: 0.5rem 1.1rem;
@@ -323,6 +333,7 @@ body {
 .skills-list li:hover {
   border-color: var(--accent);
   color: var(--accent);
+  background: #e8f5e9;
 }
 
 /* ============ PUBLICATIONS ============ */
@@ -348,7 +359,7 @@ body {
 }
 
 .pub-text {
-  color: #cdd7e2;
+  color: var(--text);
   font-size: 0.95rem;
 }
 
@@ -364,9 +375,9 @@ body {
 }
 
 .entry {
-  background: var(--surface);
+  background: var(--bg-alt);
   border: 1px solid var(--border);
-  border-radius: 12px;
+  border-radius: 10px;
   padding: 1.3rem 1.5rem;
 }
 
@@ -389,7 +400,7 @@ body {
 
 /* ============ CONTACT ============ */
 .contact p {
-  color: #cdd7e2;
+  color: var(--muted);
   max-width: 620px;
 }
 
@@ -405,6 +416,7 @@ body {
   color: var(--muted);
   font-size: 0.82rem;
   border-top: 1px solid var(--border);
+  background: var(--bg);
 }
 
 /* ============ RESPONSIVE ============ */
