@@ -2,107 +2,195 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Ahmed Alreweny</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ahmed Alreweny, PhD — Computational Scientist</title>
+  <meta name="description" content="Ahmed Alreweny, PhD — Computational Scientist working on urban atmosphere, CFD, microclimate and air quality." />
   <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
 </head>
 <body>
 
-  <!-- ===== HEADER ===== -->
-  <header>
-    <div class="header-inner">
-      <img src="images/profile.jpg" alt="Ahmed Alreweny" class="profile-photo" />
-      <div class="header-text">
-        <h1>Ahmed Alreweny</h1>
-        <p class="tagline">Atmospheric Scientist · CFD Researcher · Emissions Modeller</p>
-        <a href="files/Ahmed_Alreweny_CV.pdf" class="btn" download>Download CV</a>
+  <!-- ============ HERO ============ -->
+  <header class="hero">
+    <nav class="nav">
+      <span class="nav-logo">AA</span>
+      <div class="nav-links">
+        <a href="#work">Work</a>
+        <a href="#about">About</a>
+        <a href="#skills">Methods</a>
+        <a href="#publications">Publications</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+
+    <div class="hero-inner">
+      <img src="images/profile.jpg" alt="Ahmed Alreweny" class="hero-photo" />
+      <h1>Ahmed Alreweny, <span>PhD</span></h1>
+      <p class="hero-role">Computational Scientist</p>
+      <p class="hero-tags">Urban Atmosphere &nbsp;•&nbsp; CFD &nbsp;•&nbsp; Microclimate &nbsp;•&nbsp; Air Quality</p>
+
+      <div class="hero-btns">
+        <a href="files/Ahmed_Alreweny_CV.pdf" class="btn btn-solid" download>CV</a>
+        <a href="https://scholar.google.com/" class="btn" target="_blank" rel="noopener">Google Scholar</a>
+        <a href="https://www.linkedin.com/" class="btn" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://github.com/ahmedalreweny" class="btn" target="_blank" rel="noopener">GitHub</a>
       </div>
     </div>
   </header>
 
-  <!-- ===== NAVIGATION ===== -->
-  <nav>
-    <a href="#about">About</a>
-    <a href="#research">Research</a>
-    <a href="#projects">Projects</a>
-    <a href="#contact">Contact</a>
-  </nav>
+  <!-- ============ SELECTED WORK ============ -->
+  <section id="work" class="section">
+    <h2 class="section-title">Selected Work</h2>
+    <div class="work-grid">
 
-  <!-- ===== ABOUT ===== -->
-  <section id="about">
-    <h2>About Me</h2>
-    <p>
-      I am a researcher working at the intersection of atmospheric science,
-      computational fluid dynamics, and air-quality modelling. My work focuses
-      on downscaling emission inventories, urban microclimate analysis, and
-      wind-farm wake interactions.
-    </p>
-  </section>
+      <article class="work-card">
+        <div class="work-img">
+          <img src="images/urbanair.jpg" alt="Urban air quality CFD simulation" />
+        </div>
+        <div class="work-body">
+          <h3>Urban Air Quality &amp; Microclimate</h3>
+          <p class="work-meta">OpenFOAM · Atmospheric Boundary Layer · Thermal Stratification · Pollutant Dispersion</p>
+          <p>High-resolution CFD of pollutant dispersion and thermal comfort in complex urban environments, resolving street-canyon ventilation and the urban heat-island effect.</p>
+          <div class="work-links">
+            <a href="#" target="_blank" rel="noopener">Publication</a>
+            <a href="#" target="_blank" rel="noopener">Project</a>
+          </div>
+        </div>
+      </article>
 
-  <!-- ===== RESEARCH INTERESTS ===== -->
-  <section id="research">
-    <h2>Research Interests</h2>
-    <div class="card-grid">
+      <article class="work-card">
+        <div class="work-img">
+          <img src="images/turbulence.gif" alt="Atmospheric turbulence LES animation" />
+        </div>
+        <div class="work-body">
+          <h3>Atmospheric Turbulence Reconstruction</h3>
+          <p class="work-meta">LES · Data Assimilation · Atmospheric Flow</p>
+          <p>Large-eddy simulation combined with data assimilation to reconstruct turbulent atmospheric boundary-layer flow fields from sparse observations.</p>
+          <div class="work-links">
+            <a href="#" target="_blank" rel="noopener">Publication</a>
+            <a href="#" target="_blank" rel="noopener">Project</a>
+          </div>
+        </div>
+      </article>
 
-      <div class="card">
-        <img src="images/urbanair.jpg" alt="Urban Air Quality" />
-        <h3>Urban Air Quality</h3>
-        <p>High-resolution emission inventories and pollutant dispersion in complex urban environments.</p>
-      </div>
+      <article class="work-card">
+        <div class="work-img">
+          <img src="images/windfarm.jpg" alt="Wind farm CFD wake simulation" />
+        </div>
+        <div class="work-body">
+          <h3>Wind Farm Flow</h3>
+          <p class="work-meta">LES · Wind Energy · Turbulence Reconstruction</p>
+          <p>Wake interaction, power-loss estimation and layout studies for wind farms using large-eddy simulation of the atmospheric boundary layer.</p>
+          <div class="work-links">
+            <a href="#" target="_blank" rel="noopener">Publication</a>
+            <a href="#" target="_blank" rel="noopener">Project</a>
+          </div>
+        </div>
+      </article>
 
-      <div class="card">
-        <img src="images/turbulence.gif" alt="Turbulence Modelling" />
-        <h3>Turbulence Modelling</h3>
-        <p>LES and RANS simulations of atmospheric boundary-layer flows using OpenFOAM.</p>
-      </div>
-
-      <div class="card">
-        <img src="images/windfarm.jpg" alt="Wind Farm Aerodynamics" />
-        <h3>Wind Farm Aerodynamics</h3>
-        <p>Wake interaction, power loss estimation, and layout optimisation for offshore wind farms.</p>
-      </div>
-
-      <div class="card">
-        <img src="images/microclimate.jpg" alt="Microclimate Analysis" />
-        <h3>Microclimate Analysis</h3>
-        <p>Thermal comfort, street-canyon ventilation, and urban heat-island mitigation strategies.</p>
-      </div>
+      <article class="work-card">
+        <div class="work-img">
+          <img src="images/microclimate.jpg" alt="Industrial and thermal CFD simulation" />
+        </div>
+        <div class="work-body">
+          <h3>Industrial &amp; Thermal CFD</h3>
+          <p class="work-meta">CFD · Heat Transfer · Environmental Flows</p>
+          <p>Droplet dispersion, heat transfer and buoyancy-driven flows for industrial applications under varying atmospheric stability conditions.</p>
+          <div class="work-links">
+            <a href="#" target="_blank" rel="noopener">Publication</a>
+            <a href="#" target="_blank" rel="noopener">Project</a>
+          </div>
+        </div>
+      </article>
 
     </div>
   </section>
 
-  <!-- ===== PROJECTS ===== -->
-  <section id="projects">
-    <h2>Projects</h2>
-    <ul class="project-list">
-      <li>
-        <strong>AGATE</strong> — Satellite-constrained NH₃ / CH₄ / NOₓ emission downscaling
-        for the Po Valley using CAMS + KNMI data and commune-level livestock proxies.
-      </li>
-      <li>
-        <strong>Benelux Emission Inventory</strong> — Multi-sector atmospheric emission mapping
-        for the Benelux region with CAMS REG-ANT inputs.
-      </li>
-      <li>
-        <strong>Cooling Tower Drift</strong> — CFD study of droplet dispersion from industrial
-        cooling towers under varying atmospheric stability conditions.
-      </li>
+  <!-- ============ ABOUT ============ -->
+  <section id="about" class="section section-alt">
+    <h2 class="section-title">About</h2>
+    <p class="about-text">
+      I am a computational scientist developing high-resolution numerical models for
+      atmospheric flows, urban air quality and environmental applications. My work
+      combines computational fluid dynamics, large-eddy simulation and data
+      assimilation to understand and predict how pollutants, heat and turbulence
+      behave in the urban atmosphere. I care about turning complex physics into
+      results that are useful for real environmental and engineering decisions.
+    </p>
+  </section>
+
+  <!-- ============ METHODS & SOFTWARE ============ -->
+  <section id="skills" class="section">
+    <h2 class="section-title">Methods &amp; Software</h2>
+    <ul class="skills-list">
+      <li>OpenFOAM</li>
+      <li>LES / RANS</li>
+      <li>Atmospheric Boundary Layers</li>
+      <li>Data Assimilation</li>
+      <li>Urban CFD</li>
+      <li>Python</li>
+      <li>HPC</li>
+      <li>ParaView</li>
     </ul>
   </section>
 
-  <!-- ===== CONTACT ===== -->
-  <section id="contact">
-    <h2>Contact</h2>
-    <p>Feel free to reach out via email or connect on the platforms below.</p>
-    <ul class="contact-list">
-      <li>📧 <a href="mailto:ahmed.alreweny@example.com">ahmed.alreweny@example.com</a></li>
-      <li>🔗 <a href="https://github.com/ahmedreweny" target="_blank">github.com/ahmedreweny</a></li>
-    </ul>
+  <!-- ============ PUBLICATIONS ============ -->
+  <section id="publications" class="section section-alt">
+    <h2 class="section-title">Selected Publications</h2>
+    <ol class="pub-list">
+      <li>
+        <span class="pub-num">01</span>
+        <span class="pub-text">Author, A., Alreweny, A., &amp; Co-author, B. (2025). <em>Title of your first selected publication.</em> Journal Name, Vol(Issue), pages.</span>
+      </li>
+      <li>
+        <span class="pub-num">02</span>
+        <span class="pub-text">Alreweny, A., et al. (2024). <em>Title of your second selected publication.</em> Journal Name, Vol(Issue), pages.</span>
+      </li>
+      <li>
+        <span class="pub-num">03</span>
+        <span class="pub-text">Alreweny, A., et al. (2023). <em>Title of your third selected publication.</em> Conference / Journal, pages.</span>
+      </li>
+    </ol>
+    <a href="https://scholar.google.com/" class="btn btn-solid pub-btn" target="_blank" rel="noopener">See Google Scholar →</a>
   </section>
 
-  <!-- ===== FOOTER ===== -->
-  <footer>
-    <p>&copy; 2026 Ahmed Alreweny. All rights reserved.</p>
+  <!-- ============ EXPERIENCE & EDUCATION ============ -->
+  <section id="experience" class="section">
+    <div class="two-col">
+      <div>
+        <h2 class="section-title">Experience</h2>
+        <div class="entry">
+          <h3>VITO</h3>
+          <p class="entry-meta">Computational Scientist</p>
+          <p>Urban CFD, air-quality and emission-inventory modelling.</p>
+        </div>
+      </div>
+      <div>
+        <h2 class="section-title">Education</h2>
+        <div class="entry">
+          <h3>PhD — KU Leuven</h3>
+          <p class="entry-meta">CFD / Atmospheric Modelling</p>
+          <p>Large-eddy simulation and data assimilation of atmospheric flows.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section id="contact" class="section section-alt contact">
+    <h2 class="section-title">Contact</h2>
+    <p>Open to collaboration and research opportunities in computational fluid dynamics and atmospheric modelling.</p>
+    <div class="hero-btns">
+      <a href="mailto:ahmed.alreweny@example.com" class="btn btn-solid">Email</a>
+      <a href="https://www.linkedin.com/" class="btn" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://scholar.google.com/" class="btn" target="_blank" rel="noopener">Scholar</a>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>&copy; 2026 Ahmed Alreweny · Built with plain HTML &amp; CSS on GitHub Pages</p>
   </footer>
 
 </body>
