@@ -226,6 +226,10 @@ body {
   grid-column: 1 / -1;
 }
 
+.work-card-wide .work-img {
+  aspect-ratio: 21 / 7;
+}
+
 .work-card:hover {
   transform: translateY(-6px);
   border-color: rgba(79, 209, 197, 0.5);
