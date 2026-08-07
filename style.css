@@ -242,14 +242,16 @@ body {
   background: #0b1119;
 }
 
-.work-img img {
+.work-img img,
+.work-img video {
   width: 100%;
   height: 100%;
   object-fit: cover;
   transition: transform 0.4s;
 }
 
-.work-card:hover .work-img img {
+.work-card:hover .work-img img,
+.work-card:hover .work-img video {
   transform: scale(1.05);
 }
 
