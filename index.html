@@ -10,7 +10,20 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@400;700;800&display=swap" rel="stylesheet" />
 </head>
-<body>
+<body id="top">
+
+  <!-- ============ STICKY BAR ============ -->
+  <div class="sticky-bar" id="stickyBar">
+    <div class="sticky-inner">
+      <a href="#top" class="sticky-name">Ahmed Alreweny</a>
+      <div class="sticky-icons">
+        <a href="mailto:ahmed.alreweny@vito.be" title="Email"><img src="images/email.png" alt="Email" /></a>
+        <a href="https://www.linkedin.com/in/ahmed-alreweny-50627996/" target="_blank" rel="noopener" title="LinkedIn"><img src="images/linkedin.png" alt="LinkedIn" /></a>
+        <a href="https://scholar.google.com/citations?user=Ve_gv4EAAAAJ&amp;hl=en" target="_blank" rel="noopener" title="Google Scholar"><img src="images/google.png" alt="Google Scholar" /></a>
+        <a href="https://github.com/ahmedalreweny" target="_blank" rel="noopener" title="GitHub"><img src="images/github.png" alt="GitHub" /></a>
+      </div>
+    </div>
+  </div>
 
   <!-- ============ HERO ============ -->
   <header class="hero">
@@ -28,11 +41,13 @@
           <a href="https://www.linkedin.com/in/ahmed-alreweny-50627996/" target="_blank" rel="noopener" title="LinkedIn"><img src="images/linkedin.png" alt="LinkedIn" /></a>
           <a href="https://scholar.google.com/citations?user=Ve_gv4EAAAAJ&amp;hl=en" target="_blank" rel="noopener" title="Google Scholar"><img src="images/google.png" alt="Google Scholar" /></a>
           <a href="https://github.com/ahmedalreweny" target="_blank" rel="noopener" title="GitHub"><img src="images/github.png" alt="GitHub" /></a>
+          <a href="https://orcid.org/0000-0002-4527-3702" target="_blank" rel="noopener" title="ORCID"><img src="images/ORCID.svg" alt="ORCID" /></a>
         </div>
 
         <nav class="hero-nav">
           <a href="#about">About</a>
           <a href="#work">Research</a>
+          <a href="#projects">Projects</a>
           <a href="#skills">Skills</a>
           <a href="#publications">Publications</a>
           <a href="files/Ahmed_Alreweny_CV.pdf" download>CV</a>
@@ -41,6 +56,23 @@
     </div>
   </header>
 
+    <!-- ============ ABOUT ============ -->
+  <section id="about" class="section section-alt">
+    <h2 class="section-title">About</h2>
+    <p class="about-text">
+      I am a PhD-trained CFD and atmospheric-modelling specialist with research and
+      applied R&amp;D experience spanning urban pollutant dispersion, atmospheric
+      boundary-layer turbulence, large-eddy simulation (LES), RANS, OpenFOAM and
+      variational data assimilation. My current work at VITO covers thermally
+      stratified urban dispersion and European urban-microclimate model
+      intercomparison within UrbanAIR, building on doctoral research in lidar/LES
+      flow reconstruction, weakly constrained 4D-Var and wind-farm flow estimation.
+      I am interested in high-impact research and engineering for urban microclimate,
+      climate resilience, air quality and sustainable cities in arid regions.
+    </p>
+  </section>
+
+  
   <!-- ============ SELECTED WORK ============ -->
   <section id="work" class="section">
     <h2 class="section-title">Selected Work</h2>
@@ -102,39 +134,37 @@
     </div>
   </section>
 
-  <!-- ============ ABOUT ============ -->
-  <section id="about" class="section section-alt">
-    <h2 class="section-title">About</h2>
-    <p class="about-text">
-      I am a PhD-trained CFD and atmospheric-modelling specialist with research and
-      applied R&amp;D experience spanning urban pollutant dispersion, atmospheric
-      boundary-layer turbulence, large-eddy simulation (LES), RANS, OpenFOAM and
-      variational data assimilation. My current work at VITO covers thermally
-      stratified urban dispersion and European urban-microclimate model
-      intercomparison within UrbanAIR, building on doctoral research in lidar/LES
-      flow reconstruction, weakly constrained 4D-Var and wind-farm flow estimation.
-      I am interested in high-impact research and engineering for urban microclimate,
-      climate resilience, air quality and sustainable cities in arid regions.
-    </p>
+  <!-- ============ PROJECTS / WORKING GROUPS ============ -->
+  <section id="projects" class="section section-alt">
+    <h2 class="section-title">Projects &amp; Working Groups</h2>
+    <div class="projects-logos">
+      <a href="https://urbanair-project.eu/" target="_blank" rel="noopener" class="project-item">
+        <img src="images/projects/urbanair.png" alt="UrbanAIR" />
+      </a>
+      <a href="https://beforecast.eu/" target="_blank" rel="noopener" class="project-item">
+        <img src="images/projects/beforecast.png" alt="BEFORECAST" />
+      </a>
+      <a href="https://fairmode.jrc.ec.europa.eu/" target="_blank" rel="noopener" class="project-item">
+        <img src="images/projects/fairmode.png" alt="FAIRMODE" />
+      </a>
+      <a href="https://www.more4nature.eu//" target="_blank" rel="noopener" class="project-item">
+        <img src="images/projects/more4nature.png" alt="MORE4NATURE" />
+      </a>
+    </div>
   </section>
 
-  <!-- ============ METHODS & SOFTWARE ============ -->
+  <!-- ============ SKILLS ============ -->
   <section id="skills" class="section">
-    <h2 class="section-title">Methods &amp; Software</h2>
-    <ul class="skills-list">
-      <li>OpenFOAM</li>
-      <li>ANSYS</li>
-      <li>LES / RANS</li>
-      <li>Atmospheric Boundary Layers</li>
-      <li>Pollutant Dispersion</li>
-      <li>4D-Var / Data Assimilation</li>
-      <li>Inverse Modelling</li>
-      <li>Extended Kalman Filter</li>
-      <li>Numerical Optimization</li>
-      <li>MATLAB / Simulink</li>
-      <li>C</li>
-      <li>Model Validation &amp; Intercomparison</li>
-    </ul>
+    <h2 class="section-title">Skills</h2>
+    <div class="skills-logos">
+      <div class="skill-item"><img src="images/skills/openfoam.png" alt="OpenFOAM" /></div>
+      <div class="skill-item"><img src="images/skills/python.png" alt="Python" /></div>
+      <div class="skill-item"><img src="images/skills/matlab.png" alt="MATLAB" /></div>
+      <div class="skill-item"><img src="images/skills/Fortran.svg" alt="Fortran" /></div>
+      <div class="skill-item"><img src="images/skills/Git.svg" alt="Git" /></div>
+      <div class="skill-item"><img src="images/skills/blender.png" alt="Blender" /></div>
+      <div class="skill-item"><img src="images/skills/palm.jpg" alt="PALM" /></div>
+    </div>
   </section>
 
   <!-- ============ PUBLICATIONS ============ -->
@@ -208,9 +238,24 @@
     </div>
   </section>
 
+  <div class="back-to-top">
+    <a href="#top">Back to Top</a>
+  </div>
+
   <footer class="footer">
     <p>&copy; 2026 Ahmed Alreweny · Built with plain HTML &amp; CSS on GitHub Pages</p>
   </footer>
+
+  <script>
+    const stickyBar = document.getElementById('stickyBar');
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 400) {
+        stickyBar.classList.add('visible');
+      } else {
+        stickyBar.classList.remove('visible');
+      }
+    });
+  </script>
 
 </body>
 </html>
