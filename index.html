@@ -21,6 +21,7 @@
         <a href="https://www.linkedin.com/in/ahmed-alreweny-50627996/" target="_blank" rel="noopener" title="LinkedIn"><img src="images/linkedin.png" alt="LinkedIn" /></a>
         <a href="https://scholar.google.com/citations?user=Ve_gv4EAAAAJ&amp;hl=en" target="_blank" rel="noopener" title="Google Scholar"><img src="images/google.png" alt="Google Scholar" /></a>
         <a href="https://github.com/ahmedalreweny" target="_blank" rel="noopener" title="GitHub"><img src="images/github.png" alt="GitHub" /></a>
+        <a href="https://orcid.org/0000-0002-4527-3702" target="_blank" rel="noopener" title="ORCID"><img src="images/ORCID.svg" alt="ORCID" /></a>
       </div>
     </div>
   </div>
@@ -75,8 +76,22 @@
     <h2 class="section-title">Selected Work</h2>
     <div class="work-grid">
 
+      <article class="work-card work-card-wide">
+        <div class="work-img" data-lightbox="video" data-src="images/antwerp_diurnal_wind_temp_20240529.mp4" data-caption="UrbanAIR — Antwerp diurnal wind and temperature simulation (29 May 2024) accounting for thermal stratification and atmospheric stability.">
+          <video src="images/antwerp_diurnal_wind_temp_20240529.mp4" autoplay loop muted playsinline></video>
+        </div>
+        <div class="work-body">
+          <h3>Urban Microclimate Under Thermal Stratification &amp; Stability</h3>
+          <p class="work-meta">UrbanAIR · OpenFOAM · Thermal Stratification · Atmospheric Stability · Diurnal Cycle</p>
+          <p>High-resolution CFD simulation of the Antwerp urban environment developed within the UrbanAIR project, capturing the coupled diurnal evolution of wind and temperature while explicitly accounting for thermal stratification and atmospheric stability across convective, neutral, and stably stratified regimes.</p>
+          <div class="work-links">
+            <a href="https://urbanair-project.eu/" target="_blank" rel="noopener">UrbanAIR Project</a>
+          </div>
+        </div>
+      </article>
+
       <article class="work-card">
-        <div class="work-img">
+        <div class="work-img" data-lightbox="image" data-src="images/turbulence.gif" data-caption="Atmospheric Turbulence Reconstruction — LES-based 4D-Var with spectral-tensor regularization.">
           <img src="images/turbulence.gif" alt="Atmospheric turbulence LES animation" />
         </div>
         <div class="work-body">
@@ -90,7 +105,7 @@
       </article>
 
       <article class="work-card">
-        <div class="work-img">
+        <div class="work-img" data-lightbox="video" data-src="images/urbanair.mp4" data-caption="Urban Microclimate, Cooling &amp; Air Quality — High-resolution urban CFD.">
           <video src="images/urbanair.mp4" autoplay loop muted playsinline></video>
         </div>
         <div class="work-body">
@@ -104,7 +119,7 @@
       </article>
 
       <article class="work-card">
-        <div class="work-img">
+        <div class="work-img" data-lightbox="image" data-src="images/windfarm.png" data-caption="Wind-Farm Flow Reconstruction — LES inverse modelling using turbine power measurements.">
           <img src="images/windfarm.png" alt="Wind farm CFD wake simulation" />
         </div>
         <div class="work-body">
@@ -118,7 +133,7 @@
       </article>
 
       <article class="work-card">
-        <div class="work-img">
+        <div class="work-img" data-lightbox="video" data-src="images/thermal.mp4" data-caption="Urban Heat — Computational fluid dynamics for urban thermal comfort.">
           <video src="images/thermal.mp4" autoplay loop muted playsinline></video>
         </div>
         <div class="work-body">
@@ -228,21 +243,77 @@
         </div>
       </div>
     </div>
-  </section>
+  </section>↑ Back to Top</a>
+  </div>
 
-  <!-- ============ CONTACT ============ -->
-  <section id="contact" class="section section-alt contact">
-    <h2 class="section-title">Contact</h2>
-    <p>Open to collaboration in urban microclimate, sustainable cooling, air quality, CFD and measurement-informed atmospheric modelling.</p>
-    <div class="hero-btns">
-      <a href="https://www.linkedin.com/in/ahmed-alreweny-50627996/" class="btn btn-solid" target="_blank" rel="noopener">LinkedIn</a>
-      <a href="https://scholar.google.com/citations?user=Ve_gv4EAAAAJ&amp;hl=en" class="btn" target="_blank" rel="noopener">Google Scholar</a>
-      <a href="files/Ahmed_Alreweny_CV.pdf" class="btn" download>Download CV</a>
+  <footer class="footer">
+    <p>&copy; 2026 Ahmed Alreweny · Built with plain HTML &amp; CSS on GitHub Pages</p>
+  </footer>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-hidden="true">
+    <button class="lightbox-close" id="lightboxClose" type="button" aria-label="Close">×</button>
+    <div class="lightbox-content">
+      <div class="lightbox-stage" id="lightboxStage"></div>
+      <p class="lightbox-caption" id="lightboxCaption"></p>
     </div>
-  </section>
+  </div>
 
-  <div class="back-to-top">
-    <a href="#top">Back to Top</a>
+  <script>
+    const stickyBar = document.getElementById('stickyBar');
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 400) {
+        stickyBar.classList.add('visible');
+      } else {
+        stickyBar.classList.remove('visible');
+      }
+    });
+
+    const lightbox = document.getElementById('lightbox');
+    const stage = document.getElementById('lightboxStage');
+    const captionEl = document.getElementById('lightboxCaption');
+    const closeBtn = document.getElementById('lightboxClose');
+
+    function openLightbox(type, src, caption) {
+      stage.innerHTML = '';
+      if (type === 'video') {
+        const video = document.createElement('video');
+        video.src = src;
+        video.controls = true;
+        video.autoplay = true;
+        video.loop = true;
+        video.playsInline = true;
+        stage.appendChild(video);
+      } else {
+        const img = document.createElement('img');
+        img.src = src;
+        img.alt = caption || '';
+        stage.appendChild(img);
+      }
+      captionEl.textContent = caption || '';
+      lightbox.classList.add('open');
+      lightbox.setAttribute('aria-hidden', 'false');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeLightbox() {
+      lightbox.classList.remove('open');
+      lightbox.setAttribute('aria-hidden', 'true');
+      stage.innerHTML = '';
+      document.body.style.overflow = '';
+    }
+
+    document.querySelectorAll('.work-img[data-lightbox]').forEach((el) => {
+      el.addEventListener('click', () => {
+        openLightbox(el.dataset.lightbox, el.dataset.src, el.dataset.caption);
+      });
+    });
+
+    closeBtn.addEventListener('click', closeLightbox);
+    lightbox.addEventListener('click', (e) => {
+      if (e.target === lightbox) closeLightbox();
+    });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && lightbox.classList.contains('open')) closeLightbox();href="#top">Back to Top</a>
   </div>
 
   <footer class="footer">
